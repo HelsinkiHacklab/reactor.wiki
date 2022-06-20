@@ -24,5 +24,5 @@
   - [ ] Rewrite simulation to use ZMQ for coms
   - [ ] Rewrite simulation bottelenecks in Rust for performance
   - [ ] Set up RPi to run the simulation
-  - [ ] Rewrite arduino coms for msgpack (there are also probably some interesting bugs in the old homebrew protocol, I fixed some related to aircores for Odysseus LARP)
+  - [X] ~~Rewrite arduino coms for msgpack (there are also probably some interesting bugs in the old homebrew protocol, I fixed some related to aircores for Odysseus LARP)~~ the msgpack library for Arduino is not compatible with old boards.
   - [ ] DMX/OSC trigger outputs for various simulation events (alert, red alert, meltdown, alert recoveries, reset)
